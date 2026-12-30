@@ -1,30 +1,36 @@
-# Tasty Restaurant
+<p align="center">
+  <img src="docs/images/cover.webp" alt="Tasty: منيو وسلة وطلب، بموقع واحد" width="100%">
+</p>
 
-A modern, responsive restaurant web app that lets customers browse the menu, search for dishes, add items to a cart, and enjoy a smooth ordering experience.
+<div dir="rtl">
 
-[Live Demo →](https://tasty-restaurant-abdulrahmans-projects-8a950f9f.vercel.app/)
+**موقع مطعم:** منيو بتصنيفات وبحث، سلة بتحسب المجموع، ووضع داكن. مشروع تدريب على React.
 
-## 📸 Screenshots
-![Cart drawer](./card2.png)
-![Comments](./comments.png)
-![Blog](./blog.png)
-![Menu with search](./menu.png)
-![Cart drawer](./card.png)
-![Homepage](./home.png)
+**[جرّب الموقع ←](https://tasty-restaurant-abdulrahmans-projects-8a950f9f.vercel.app/)**
 
-## ✨ Features
+<p align="center">
+  <img src="docs/images/home.webp" alt="الرئيسية" width="49%">
+  <img src="docs/images/menu.webp" alt="المنيو" width="49%">
+</p>
 
-- Dynamic menu with categories and rich dish cards  
-- Real-time shopping cart with quantity controls & total calculation  
-- Fast client-side search to find your favorite meals instantly  
-- Beautiful, accessible UI with dark mode support  
-- Mobile-first responsive design  
-- Lightweight global state management
+<p align="center">
+  <img src="docs/images/card2.webp" alt="السلة" width="49%">
+  <img src="docs/images/blog.webp" alt="المدوّنة" width="49%">
+</p>
 
-## 🚀 Tech Stack
+## التشغيل
 
-- **Framework:** React (Vite)  
-- **UI Library:** Chakra UI  
-- **State Management:** Zustand  
-- **Styling:** Emotion (via Chakra)  
-- **Deployment:** Vercel
+<div dir="ltr">
+
+```bash
+git clone https://github.com/AbdAlm10/Tasty-restaurant.git
+cd Tasty-restaurant
+npm install
+npm run dev      # http://localhost:5173
+```
+
+</div>
+
+مبني بـ React و Vite و Chakra UI و Zustand.
+
+</div>
